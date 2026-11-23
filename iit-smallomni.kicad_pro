@@ -870,7 +870,7 @@
       "plot": "./",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "iit-smallomni.step",
+      "step": "exports/iit-smallomni.step",
       "svg": "",
       "vrml": ""
     },

@@ -14656,7 +14656,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 251.46 274.32 0)
+		(at 273.05 273.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14667,7 +14667,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c0f056a-72d7-4dc6-8c33-1a3837a3a4f0")
 		(property "Reference" "H3"
-			(at 254 273.0499 0)
+			(at 275.59 271.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14678,7 +14678,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 254 275.5899 0)
+			(at 275.59 274.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14689,7 +14689,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 251.46 274.32 0)
+			(at 273.05 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14700,7 +14700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 274.32 0)
+			(at 273.05 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14711,7 +14711,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 251.46 274.32 0)
+			(at 273.05 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20561,7 +20561,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 273.05 274.32 0)
+		(at 251.46 273.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20571,8 +20571,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83860991-3601-4855-9cb5-e024e85e8b2d")
-		(property "Reference" "H4"
-			(at 275.59 273.0499 0)
+		(property "Reference" "H2"
+			(at 254 271.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20583,7 +20583,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 275.59 275.5899 0)
+			(at 254 274.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20594,7 +20594,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 273.05 274.32 0)
+			(at 251.46 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20605,7 +20605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 274.32 0)
+			(at 251.46 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20616,7 +20616,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 273.05 274.32 0)
+			(at 251.46 273.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20629,7 +20629,7 @@
 		(instances
 			(project "iit-smallomni"
 				(path "/7bce4676-45a5-4a88-afc4-c22791068c92"
-					(reference "H4")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -26708,7 +26708,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2f24792-b690-4ff9-9078-ff1556f17726")
-		(property "Reference" "H2"
+		(property "Reference" "H4"
 			(at 275.59 265.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26766,7 +26766,7 @@
 		(instances
 			(project "iit-smallomni"
 				(path "/7bce4676-45a5-4a88-afc4-c22791068c92"
-					(reference "H2")
+					(reference "H4")
 					(unit 1)
 				)
 			)
