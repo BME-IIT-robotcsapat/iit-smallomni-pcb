@@ -7669,6 +7669,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 186.69) (xy 109.22 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0afd109d-70f6-4168-9a1d-27667e496bfd")
+	)
+	(wire
+		(pts
 			(xy 363.22 115.57) (xy 375.92 115.57)
 		)
 		(stroke
@@ -8359,6 +8369,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 194.31) (xy 109.22 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "369cf24f-6b12-4a51-ae01-8e08106f97cb")
+	)
+	(wire
+		(pts
 			(xy 67.31 43.18) (xy 78.74 43.18)
 		)
 		(stroke
@@ -8746,6 +8766,16 @@
 			(type default)
 		)
 		(uuid "4e7b03e6-4fc0-4977-9cbd-393bbb674cbc")
+	)
+	(wire
+		(pts
+			(xy 107.95 189.23) (xy 109.22 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e9730c6-08df-46b3-8464-877229957076")
 	)
 	(wire
 		(pts
@@ -10929,6 +10959,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 191.77) (xy 109.22 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec3bccab-a8ef-4388-ae85-293a2489a433")
+	)
+	(wire
+		(pts
 			(xy 370.84 171.45) (xy 370.84 186.69)
 		)
 		(stroke
@@ -11387,6 +11427,16 @@
 		)
 		(uuid "3ac5d61f-eb9b-49f3-b6f4-3b87efe7e8aa")
 	)
+	(label "I2C_SDA"
+		(at 107.95 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3cbf5d29-2877-4826-9738-3908216f61b6")
+	)
 	(label "UV_Trig_1"
 		(at 76.2 195.58 0)
 		(effects
@@ -11746,6 +11796,16 @@
 			(justify right bottom)
 		)
 		(uuid "a006df88-6273-4e40-92bb-e671911aea0c")
+	)
+	(label "I2C_SCL"
+		(at 107.95 191.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a261ced0-eb54-4cd5-8205-205eba28039a")
 	)
 	(label "MOSI"
 		(at 254 39.37 0)
@@ -12797,6 +12857,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 106.68 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "00564eb0-7750-4fbb-b0c3-cc3b78f1d795")
+		(property "Reference" "#PWR084"
+			(at 106.68 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 106.68 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 106.68 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ebc8395-79e4-454e-9be5-7256d84b45ec")
+		)
+		(instances
+			(project "iit-smallomni"
+				(path "/7bce4676-45a5-4a88-afc4-c22791068c92"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 332.74 74.93 0)
 		(unit 1)
@@ -13266,6 +13403,94 @@
 			(project "iit-smallomni"
 				(path "/7bce4676-45a5-4a88-afc4-c22791068c92"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 114.3 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05f45160-36bd-4097-8a10-8d30f8b34d94")
+		(property "Reference" "J13"
+			(at 116.84 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "I2C expansion"
+			(at 116.84 191.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 114.3 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 114.3 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9c7a872-cc73-4e0b-ad63-ba17aa8bfc56")
+		)
+		(pin "3"
+			(uuid "1b3cdc89-3b97-408f-9670-2900e8309f0f")
+		)
+		(pin "2"
+			(uuid "0e9e6489-0298-480a-9150-8a6e466c9fb1")
+		)
+		(pin "4"
+			(uuid "9684cd09-5274-498d-b7cd-6a8d896bcb22")
+		)
+		(instances
+			(project "iit-smallomni"
+				(path "/7bce4676-45a5-4a88-afc4-c22791068c92"
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -18865,6 +19090,83 @@
 			(project "iit-smallomni"
 				(path "/7bce4676-45a5-4a88-afc4-c22791068c92"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 107.95 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "648743eb-af32-4d57-837d-7e45a9ace823")
+		(property "Reference" "#PWR085"
+			(at 107.95 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8597525-5a3b-4f71-9e8b-b9276b081f13")
+		)
+		(instances
+			(project "iit-smallomni"
+				(path "/7bce4676-45a5-4a88-afc4-c22791068c92"
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
