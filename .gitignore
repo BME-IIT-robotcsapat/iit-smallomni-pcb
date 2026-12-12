@@ -33,3 +33,7 @@ fp-info-cache
 
 # KiCad history
 .history/
+
+# Manufacturing data
+gerbers/
+*.zip
